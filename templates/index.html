@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101827">
+    <title>CLASSROOM 7C</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #101827;
+            color: white;
+        }
+        header {
+            padding: 22px;
+            background: #172438;
+            border-bottom: 1px solid #29394f;
+        }
+        header h1 { margin: 0; color: #65a8ff; }
+        header p { color: #a8b8cc; }
+        main {
+            max-width: 900px;
+            margin: 35px auto;
+            padding: 20px;
+        }
+        .welcome {
+            background: linear-gradient(135deg, #244b80, #172438);
+            padding: 30px;
+            border-radius: 18px;
+        }
+        .welcome h2 { margin-top: 0; }
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 16px;
+            margin-top: 22px;
+        }
+        .card {
+            background: #1b2a40;
+            border: 1px solid #30445e;
+            border-radius: 14px;
+            padding: 22px;
+        }
+        .card h3 { color: #75b4ff; }
+        footer {
+            text-align: center;
+            color: #8192a8;
+            padding: 25px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>CLASSROOM 7C</h1>
+        <p>Digital Classroom Platform</p>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Selamat Datang di CLASSROOM 7C!</h2>
+            <p>Tempat belajar, berbagi informasi, dan mengelola kegiatan kelas.</p>
+        </section>
+
+        <section class="cards">
+            <div class="card">
+                <h3>📢 Pengumuman</h3>
+                <p>Informasi terbaru dari kelas.</p>
+            </div>
+            <div class="card">
+                <h3>📚 Tugas</h3>
+                <p>Lihat dan kelola tugas kelas.</p>
+            </div>
+            <div class="card">
+                <h3>📅 Jadwal</h3>
+                <p>Informasi jadwal pelajaran.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>© 2026 CLASSROOM 7C</footer>
+</body>
+</html>
