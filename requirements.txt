@@ -1,7 +1,2 @@
-
 Flask
-Flask-SQLAlchemy
-Flask-Login
-psycopg[binary]
 gunicorn
-paho-mqtt
